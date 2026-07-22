@@ -66,4 +66,4 @@ Traditional assistants serve an individual; enterprise agents serve a closed org
 
 ---
 
-**Project entry:** [X · @TagAgentX](https://x.com/TagAgentX)
+**Project entry:** [X · @TagAgentX](https://x.com/TagAgentX) · [TagAgent Community](https://tagai.fun/tag-detail/TagAgent)
